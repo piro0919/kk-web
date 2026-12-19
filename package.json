@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "@hookform/error-message": "2.0.1",
-    "@hookform/resolvers": "7.0.20",
+    "@hookform/resolvers": "7.0.21",
     "@t3-oss/env-nextjs": "0.13.11",
     "@vercel/analytics": "2.0.1",
     "@vercel/speed-insights": "2.1.1",
