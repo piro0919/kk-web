@@ -197,10 +197,10 @@ importers:
     dependencies:
       '@hookform/error-message':
         specifier: 2.0.1
-        version: 2.0.1(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
+        version: 2.0.1(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
       '@hookform/resolvers':
-        specifier: 7.0.22
-        version: 7.0.22(@standard-schema/spec@1.1.0)(ajv@8.20.0)(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
+        specifier: 7.0.26
+        version: 7.0.26(@standard-schema/spec@1.1.0)(ajv@8.20.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
       '@t3-oss/env-nextjs':
         specifier: 0.13.11
         version: 0.13.11(typescript@6.0.3)(zod@4.6.7)
@@ -235,8 +235,8 @@ importers:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       nodemailer:
-        specifier: 10.6.7
-        version: 10.6.7
+        specifier: 10.6.11
+        version: 10.6.11
       parse-md:
         specifier: 3.0.3
         version: 3.0.3
@@ -250,8 +250,8 @@ importers:
         specifier: 3.1.0
         version: 3.1.0(react@19.3.1)
       react-hook-form:
-        specifier: 7.93.0
-        version: 7.93.0(@types/react@19.3.4)(react@19.3.1)
+        specifier: 7.94.0
+        version: 7.94.0(@types/react@19.3.4)(react@19.3.1)
       react-hotjar:
         specifier: 6.3.1
         version: 6.3.1
@@ -749,8 +749,8 @@ packages:
       react-dom: '>=16.8.0'
       react-hook-form: ^7.0.0
 
-  '@hookform/resolvers@7.0.22':
-    resolution: {integrity: sha512-Wmto+c1F6cpP1NUfGImUqFczpZDvUgpoE7HHXTNDfWVLheLFcoEiXfqC3OQ5YCXyYrBY9I1Sv/N/RXNNTfjCHg==}
+  '@hookform/resolvers@7.0.26':
+    resolution: {integrity: sha512-vPU1hFNXVy3/5BVYpfSy2qyk0bbH+riBT5aDUcFBkaHpvcwjoLYkX+CGBgPEni4v1j1ARVBvquXRxHZd1twlFw==}
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
       '@vinejs/vine': ^2.0.0 || ^3.0.0 || ^4.0.0
@@ -4477,8 +4477,8 @@ packages:
     resolution: {integrity: sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==}
     engines: {node: '>=18'}
 
-  nodemailer@10.6.7:
-    resolution: {integrity: sha512-oM3qCUHeOdWD7Y88IymeI/zl33dbg585hKl49e1inGhb5Z9fSOGSdrXXTCkbw6389t6Dhwf369nyF1z2tGnvLQ==}
+  nodemailer@10.6.11:
+    resolution: {integrity: sha512-Y5u2wkYQx/PmCG7UdN35eBSbp6SZV4fk59TRmgSWtqDFgoSZyOJI1tbCeCmyTUQGq/tmlS4Wl2an/reKg/g71Q==}
     engines: {node: '>=20.0.0'}
 
   normalize-package-data@8.0.0:
@@ -4874,8 +4874,8 @@ packages:
     peerDependencies:
       react: '>=16.4.1'
 
-  react-hook-form@7.93.0:
-    resolution: {integrity: sha512-2SOCGeOwo6l9e9ztFj43WaqfxHYmum0hPtESqbfLxMJVdcDtHk6SU0Jp5ErBDNYilCO6hRJeMu79cqZuMQAhsA==}
+  react-hook-form@7.94.0:
+    resolution: {integrity: sha512-ebG11u+E3Lu652Gvm5aoX6UjUnbXttjXfdUWMPYnrw8qzEnYHvicgruSyX0ITOxhKABm6Mzaswbe568ZUzDvEA==}
     engines: {node: '>=18.0.0'}
     peerDependencies:
       '@types/react': '*'
@@ -6410,16 +6410,16 @@ snapshots:
     dependencies:
       '@formatjs/fast-memoize': 3.1.8
 
-  '@hookform/error-message@2.0.1(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)':
+  '@hookform/error-message@2.0.1(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)':
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      react-hook-form: 7.93.0(@types/react@19.3.4)(react@19.3.1)
+      react-hook-form: 7.94.0(@types/react@19.3.4)(react@19.3.1)
 
-  '@hookform/resolvers@7.0.22(@standard-schema/spec@1.1.0)(ajv@8.20.0)(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
+  '@hookform/resolvers@7.0.26(@standard-schema/spec@1.1.0)(ajv@8.20.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
     dependencies:
       '@standard-schema/utils': 0.3.0
-      react-hook-form: 7.93.0(@types/react@19.3.4)(react@19.3.1)
+      react-hook-form: 7.94.0(@types/react@19.3.4)(react@19.3.1)
     optionalDependencies:
       '@standard-schema/spec': 1.1.0
       ajv: 8.20.0
@@ -10234,7 +10234,7 @@ snapshots:
 
   node-releases@2.0.69: {}
 
-  nodemailer@10.6.7: {}
+  nodemailer@10.6.11: {}
 
   normalize-package-data@8.0.0:
     dependencies:
@@ -10695,7 +10695,7 @@ snapshots:
       react: 19.3.1
       react-async-script: 1.2.0(react@19.3.1)
 
-  react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1):
+  react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
