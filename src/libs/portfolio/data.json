@@ -214,6 +214,13 @@
   ],
   "APPLICATION": [
     {
+      "descriptionEn": "A macOS menu bar app that sets the volume of each app that is making sound.",
+      "descriptionJa": "音が出ているアプリの音量を、メニューバーから1つずつ変えられる Mac 向けのアプリです。",
+      "name": "Mixeen",
+      "repo": "https://github.com/piro0919/mixeen",
+      "url": "https://mixeen.kkweb.io"
+    },
+    {
       "descriptionEn": "A macOS app that changes how the menu bar looks: Default, Rounded or Split.",
       "descriptionJa": "メニューバーの見た目を、そのまま・角丸・左右に分割の3つから選んで変える、Mac 向けのアプリです。",
       "name": "Ice Ball",
