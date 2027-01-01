@@ -560,6 +560,13 @@
   ],
   "EXTENSION": [
     {
+      "descriptionEn": "A Firefox extension that shows Latest, Popular and Oldest as buttons side by side on YouTube channels, instead of a dropdown.",
+      "descriptionJa": "YouTube のチャンネルで「新しい順・人気の動画・古い順」を、セレクトボックスではなく横並びのボタンで表示する Firefox 拡張機能です。",
+      "name": "Sort Buttons for YouTube",
+      "repo": "https://github.com/piro0919/sort-buttons-for-youtube",
+      "url": "https://sort-buttons-for-youtube.kkweb.io"
+    },
+    {
       "descriptionEn": "A Firefox extension that copies your account's email address when you press and hold your avatar on Google.",
       "descriptionJa": "Google の右上にある自分のアイコンを長押しすると、そのアカウントのメールアドレスをコピーする Firefox 拡張機能です。",
       "name": "Email Copier for Google",
